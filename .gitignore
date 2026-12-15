@@ -1,0 +1,31 @@
+# Dependencies
+**/node_modules/
+**/.vite/
+
+# Build output
+**/dist/
+**/*.tsbuildinfo
+
+# Local environment / credentials — never commit
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs and process state
+**/*.log
+**/*.pid
+**/*.tmp
+.run/
+
+# Runtime caches the relay rebuilds from CoinGecko
+relay/data/
+
+# Working notes — not part of the product
+PLAN.md
+
+# macOS noise
+.DS_Store
+**/.DS_Store
+
+# internal deploy notes — never published
+deploy/

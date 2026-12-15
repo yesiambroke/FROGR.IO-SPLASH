@@ -1,0 +1,17 @@
+{
+  "name": "clip-screener",
+  "private": true,
+  "type": "module",
+  "description": "Clip-size screener for Solana meme pools, powered by the CoinGecko API.",
+  "workspaces": [
+    "relay",
+    "web"
+  ],
+  "scripts": {
+    "dev:relay": "npm run dev --workspace relay",
+    "dev:web": "npm run dev --workspace web",
+    "build": "npm run build --workspace relay && npm run build --workspace web",
+    "typecheck": "npm run typecheck --workspace relay && npm run typecheck --workspace web",
+    "test": "npm run test --workspace relay"
+  }
+}
